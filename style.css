@@ -1,0 +1,1422 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* 
+ ================== 
+ Navbar and Header
+ ==================
+ */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #242424;
+  width: 100%;
+  height: 12vh;
+}
+
+.logo {
+  margin: 1rem;
+}
+.logo h1 {
+  font-size: clamp(1em, 2.2em, 4em);
+  color: #73d1aa;
+}
+
+.logo p {
+  font-size: clamp(0.3em, 0.5em, 1em);
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: white;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  right: -50vw;
+  width: 50vw;
+  height: 100vh;
+  background: #242424;
+  padding-top: 3rem;
+  transition: 0.4s ease;
+  z-index: 150;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  transition: all 0.4s;
+}
+
+#menu-toggle:checked ~ .navbar {
+  right: 0;
+}
+
+.header .navbar ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1.8rem;
+  position: relative;
+  bottom: 14rem;
+  right: 3rem;
+}
+.header .navbar ul li {
+  list-style: none;
+}
+.header .navbar ul li a {
+  list-style: none;
+  text-decoration: none;
+  font-size: clamp(0.5em, 1.2em, 2em);
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.header .navbar ul li a:hover {
+  color: #00744d;
+}
+
+.navbar ul i {
+  color: #00744d;
+}
+
+.navbar ul i:hover {
+  color: white;
+}
+.hambourg {
+  color: white;
+  font-size: clamp(1em, 1.7em, 4em);
+  margin: 1rem;
+  cursor: pointer;
+  z-index: 200;
+}
+
+/* 
+ ================== 
+ End Navbar and Header
+ ==================
+ */
+
+/* 
+ ================== 
+ Section One
+ ==================
+ */
+.sec-one {
+  width: 100%;
+  height: 88vh;
+  background: linear-gradient(
+    to right,
+    #000000 0%,
+    #000000 40%,
+    #003f2f 70%,
+    #00744d 100%
+  );
+}
+
+.sec-one .text-sec-one {
+  width: 50%;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin: 0 auto;
+  padding-top: 3rem;
+}
+
+.sec-one .text-sec-one .p-creative {
+  font-size: clamp(0.5em, 0.7em, 2em);
+  letter-spacing: 2px;
+}
+
+.sec-one .text-sec-one h2 {
+  font-size: clamp(0.5em, 1.5em, 2em);
+}
+.sec-one .text-sec-one .p-lorem {
+  width: 70vw;
+  font-size: clamp(0.5em, 0.8em, 2em);
+  line-height: 1rem;
+}
+.sec-one .text-sec-one h2 span {
+  color: #6edbb7;
+}
+.img-sec-one {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.sec-one img {
+  position: relative;
+  bottom: 4.5em;
+  left: 0;
+  width: clamp(30vw, 99.8vw, 110vw);
+}
+
+.icon-about {
+  display: none;
+}
+/* ================== 
+   End Section One
+ ==================
+  */
+
+/* ================== 
+    Section Two
+ ==================
+  */
+.sec-two {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  background-color: #000000;
+  color: white;
+  padding: 0.8rem;
+}
+
+.sec-two .text-sec-two .p-services {
+  font-size: clamp(0.5em, 0.6em, 2em);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #6edbb7;
+}
+
+.sec-two .text-sec-two h2 {
+  font-size: clamp(0.5em, 1.5em, 2em);
+  text-transform: uppercase;
+  padding-top: 0.7rem;
+}
+
+.sec-two .text-sec-two h2 span {
+  color: #6edbb7;
+}
+
+.sec-two .text-sec-two .p-loremm {
+  font-size: clamp(0.5em, 0.9em, 2em);
+  line-height: 1.2rem;
+  padding-top: 0.7rem;
+}
+
+.sec-two .text-sec-two .btn-view {
+  border: none;
+  width: 25vw;
+  height: 3.8vh;
+  background-color: #73d1aa;
+  color: white;
+  margin-top: 0.7rem;
+  border-radius: 0.1rem;
+  transition: all 0.3s;
+}
+
+.sec-two .text-sec-two .btn-view:hover {
+  color: #73d1aa;
+  background-color: white;
+}
+
+.sec-two .four-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 95vw;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.sec-two .four-div div {
+  min-width: 90%;
+}
+
+.sec-two .four-div .gradient {
+  width: 40%;
+  padding: 1rem;
+  background: linear-gradient(
+    to bottom,
+    #000000 0%,
+    #000000 30%,
+    #003f2f 70%,
+    #00744d 100%
+  );
+}
+
+.sec-two .four-div .gradient-two {
+  width: 40%;
+  padding: 1rem;
+  background-color: #1b1b1bec;
+}
+
+.sec-two .four-div .gradient-three {
+  width: 40%;
+  padding: 1rem;
+  background-color: #1b1b1bec;
+}
+.sec-two .four-div div img {
+  width: clamp(10vw, 20vw, 50vw);
+  padding-top: 0.8rem;
+}
+
+.sec-two .four-div div h3 {
+  font-size: clamp(1vw, 3.7vw, 6vw);
+}
+.sec-two .four-div div p {
+  font-size: clamp(1vw, 2.4vw, 6vw);
+  padding-top: 0.3rem;
+  color: #c0bbbb;
+}
+/* ================== 
+  End Section Two
+ ==================
+  */
+
+/*
+ ================
+ Section Three 
+ ================
+ */
+.sec-three {
+  background-color: #121212;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem;
+}
+
+.sec-three .img-div img {
+  width: clamp(5vw, 75vw, 100vw);
+  margin: 0 auto;
+}
+.sec-three .clean-modern div {
+  margin-top: 1rem;
+}
+.sec-three .clean-modern div h5 {
+  font-size: clamp(0.4em, 1.3rem, 10em);
+}
+.sec-three .clean-modern div p {
+  font-size: clamp(0.4em, 1.1rem, 10em);
+  width: 70%;
+  margin: 0 auto;
+  padding-top: 0.3rem;
+  color: #c0bbbb;
+  line-height: 1.4rem;
+}
+
+.sec-three .clean-modern div img {
+  width: clamp(5vw, 25vw, 38vw);
+}
+
+.sec-three .text-sec-three-div h2 {
+  font-size: clamp(0.4em, 1.4rem, 10em);
+  width: 60%;
+  margin: 0 auto;
+  padding-top: 0.2rem;
+}
+
+.sec-three .text-sec-three-div h2 span {
+  color: #6edbb7;
+}
+.sec-three .text-sec-three-div .p-lorem-sec-three {
+  width: 80%;
+  margin: 0 auto;
+  padding-top: 0.3rem;
+  line-height: 1.3rem;
+}
+
+/*
+ ================
+ End Section Three 
+ ================
+ */
+
+/*
+ ================
+ Section Four 
+ ================
+ */
+.sec-four {
+  background-image: url("./img/imgi_36_1.jpg");
+  background-position: right;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.sec-four div img {
+  width: clamp(5vw, 25vw, 38vw);
+}
+
+.sec-four div .num-div span {
+  font-size: clamp(0.4em, 1.8rem, 10em);
+  padding-right: 0.5rem;
+  font-weight: 600;
+  color: #6edbb7;
+}
+
+.sec-four div .num-div {
+  font-size: clamp(0.4em, 1.5rem, 10em);
+}
+.sec-four div p {
+  font-size: clamp(0.4em, 1.3rem, 10em);
+  letter-spacing: 0.1rem;
+}
+/*
+ ================
+ End Section Four 
+ ================
+ */
+
+@media (min-width: 576px) {
+  /* 
+ ================== 
+ Navbar and Header
+ ==================
+ */
+  .header {
+    height: 15vh;
+  }
+
+  .logo {
+    margin: 2rem;
+  }
+  .logo h1 {
+    font-size: clamp(1em, 2.1em, 4em);
+  }
+
+  .logo p {
+    font-size: clamp(0.3em, 0.4em, 1em);
+  }
+
+  .navbar {
+    right: -40vw;
+    width: 40vw;
+  }
+
+  .header .navbar ul {
+    bottom: 1rem;
+    right: 4rem;
+  }
+
+  .hambourg {
+    font-size: clamp(1em, 1.9em, 4em);
+    margin: 1.2rem;
+  }
+  /* 
+ ================== 
+ End Navbar and Header
+ ==================
+ */
+
+  /* 
+ ================== 
+ Section One
+ ==================
+ */
+  .sec-one {
+    width: 100%;
+    height: 180vh;
+  }
+
+  .sec-one .text-sec-one {
+    width: 45%;
+    gap: 0.6rem;
+    padding-top: 2.5rem;
+  }
+
+  .sec-one .text-sec-one .p-creative {
+    font-size: clamp(0.5em, 0.8em, 2em);
+  }
+
+  .sec-one .text-sec-one h2 {
+    font-size: clamp(0.5em, 1.6em, 2em);
+  }
+  .sec-one .text-sec-one .p-lorem {
+    width: 70vw;
+    font-size: clamp(0.5em, 0.9em, 2em);
+    line-height: 1.2rem;
+  }
+
+  .sec-one img {
+    position: relative;
+    bottom: 7.7em;
+    left: 1.33em;
+    width: clamp(30vw, 90vw, 110vw);
+  }
+  /* ================== 
+   End Section One
+ ==================
+  */
+
+  /* ================== 
+    Section Two
+ ==================
+  */
+  .sec-two {
+    padding: 3rem;
+  }
+
+  .sec-two .text-sec-two h2 {
+    font-size: clamp(0.5em, 1.7em, 2em);
+    padding-top: 0.9rem;
+  }
+
+  .sec-two .text-sec-two .p-loremm {
+    font-size: clamp(0.5em, 1em, 2em);
+    line-height: 1.3rem;
+    padding-top: 0.7rem;
+  }
+
+  .sec-two .text-sec-two .btn-view {
+    width: 18vw;
+    height: 6.9vh;
+    margin-top: 1rem;
+  }
+
+  .sec-two .four-div {
+    width: 90vw;
+    gap: 1.3rem;
+  }
+
+  .sec-two .four-div div {
+    min-width: 80%;
+  }
+
+  .sec-two .four-div div img {
+    width: clamp(10vw, 15vw, 50vw);
+    padding-top: 0.6rem;
+  }
+
+  .sec-two .four-div div p {
+    padding-top: 0.7rem;
+  }
+  /* ================== 
+  End Section Two
+ ==================
+  */
+
+  /*
+ ================
+ Section Three 
+ ================
+ */
+  .sec-three .img-div img {
+    width: clamp(5vw, 70vw, 100vw);
+  }
+
+  .sec-three .clean-modern div h5 {
+    font-size: clamp(0.4em, 1.7rem, 10em);
+  }
+
+  .sec-three .text-sec-three-div h2 {
+    font-size: clamp(0.4em, 1.6rem, 10em);
+  }
+
+  .sec-three .text-sec-three-div .p-lorem-sec-three {
+    width: 80%;
+  }
+
+  /*
+ ================
+ End Section Three 
+ ================
+ */
+
+  /*
+ ================
+ Section Four 
+ ================
+ */
+  .sec-four {
+    height: 190vh;
+    gap: 1.9rem;
+    padding: 2rem;
+  }
+
+  .sec-four div img {
+    width: clamp(5vw, 17vw, 38vw);
+  }
+
+  .sec-four div .num-div span {
+    font-size: clamp(0.4em, 2rem, 10em);
+    padding-right: 0.3rem;
+  }
+
+  .sec-four div .num-div {
+    font-size: clamp(0.4em, 1.5rem, 10em);
+  }
+  .sec-four div p {
+    font-size: clamp(0.4em, 1.2rem, 10em);
+  }
+  /*
+ ================
+ End Section Four 
+ ================
+ */
+}
+
+@media (min-width: 768px) {
+  /* 
+ ================== 
+ Navbar and Header
+ ==================
+ */
+
+  .hambourg {
+    font-size: clamp(1em, 2em, 4em);
+  }
+
+  .navbar {
+    right: -40vw;
+    width: 40vw;
+  }
+
+  .header .navbar ul {
+    gap: 2rem;
+    bottom: -3rem;
+    right: 6rem;
+  }
+
+  .header .navbar ul li a {
+    font-size: clamp(0.5em, 1.4em, 2em);
+  }
+
+  /* 
+ ================== 
+ End Navbar and Header
+ ==================
+ */
+
+  /* 
+ ================== 
+ Section One
+ ==================
+ */
+  .sec-one {
+    height: 226vh;
+  }
+  .sec-one .text-sec-one {
+    width: 70%;
+    gap: 0.7rem;
+    padding-top: 2rem;
+  }
+
+  .sec-one .text-sec-one .p-creative {
+    font-size: clamp(0.5em, 1em, 2.3em);
+    letter-spacing: 3px;
+  }
+
+  .sec-one .text-sec-one h2 {
+    font-size: clamp(0.5em, 1.9em, 5em);
+  }
+  .sec-one .text-sec-one .p-lorem {
+    width: 60vw;
+    font-size: clamp(0.5em, 1.1em, 2em);
+    line-height: 1.5rem;
+  }
+
+  .sec-one img {
+    position: relative;
+    bottom: 10.7em;
+    width: clamp(30vw, 92.4vw, 110vw);
+  }
+
+  .icon-about {
+    display: none;
+  }
+  /* 
+ ================== 
+ End Section One
+ ==================
+ */
+
+  /* 
+ ================== 
+ Section Two
+ ==================
+ */
+  .sec-two .text-sec-two h2 {
+    font-size: clamp(0.5em, 1.9em, 2em);
+  }
+
+  .sec-two .text-sec-two .p-loremm {
+    width: 85%;
+    margin: 0 auto;
+    font-size: clamp(0.5em, 1.2em, 2em);
+    line-height: 1.7rem;
+  }
+
+  .sec-two .text-sec-two .btn-view {
+    width: 14vw;
+    margin-top: 2rem;
+  }
+
+  .sec-two .four-div {
+    width: 70vw;
+    gap: 1.7rem;
+    margin-top: 3rem;
+  }
+
+  .sec-two .four-div div {
+    min-width: 80%;
+  }
+
+  .sec-two .four-div .gradient {
+    width: 30%;
+    padding: 1rem;
+  }
+
+  .sec-two .four-div .gradient-two {
+    width: 30%;
+    padding: 1rem;
+  }
+
+  .sec-two .four-div .gradient-three {
+    width: 30%;
+    padding: 1rem;
+  }
+  .sec-two .four-div div img {
+    width: clamp(10vw, 4vw, 50vw);
+    padding-top: 0.8rem;
+  }
+
+  .sec-two .four-div div:hover {
+    transform: translateY(-2rem);
+  }
+
+  .sec-two .four-div div h3 {
+    font-size: clamp(1vw, 3.7vw, 6vw);
+  }
+  .sec-two .four-div div p {
+    font-size: clamp(1vw, 2vw, 6vw);
+    padding-top: 0.6rem;
+  }
+  /* 
+ ================== 
+ End Section Two
+ ==================
+ */
+
+  /*
+ ================
+ Section Three 
+ ================
+ */
+  .sec-three {
+    gap: 1rem;
+    padding: 1.7rem;
+  }
+
+  .sec-three .clean-modern div h5 {
+    font-size: clamp(0.4em, 1.8rem, 10em);
+  }
+  .sec-three .clean-modern div p {
+    font-size: clamp(0.4em, 1rem, 10em);
+    line-height: 1.7rem;
+  }
+
+  .sec-three .clean-modern div img {
+    width: clamp(5vw, 15vw, 38vw);
+  }
+
+  .sec-three .text-sec-three-div h2 {
+    font-size: clamp(0.4em, 1.9rem, 10em);
+    margin: 0.3rem auto;
+  }
+
+  .sec-three .text-sec-three-div .p-lorem-sec-three {
+    width: 70%;
+    font-size: clamp(0.4em, 1.2rem, 10em);
+    line-height: 1.8rem;
+  }
+  /*
+ ================
+ End Section Three 
+ ================
+ */
+
+  /*
+ ================
+ Section Four 
+ ================
+ */
+  .sec-four {
+    height: 45vh;
+    flex-direction: row;
+    gap: 4rem;
+  }
+
+  .sec-four div img {
+    width: clamp(5vw, 8vw, 38vw);
+  }
+
+  .sec-four div .num-div span {
+    font-size: clamp(0.4em, 1.5rem, 10em);
+  }
+
+  .sec-four div .num-div {
+    font-size: clamp(0.4em, 1.3rem, 10em);
+    margin: 0.6rem 0;
+  }
+  .sec-four div p {
+    font-size: clamp(0.4em, 1rem, 10em);
+    letter-spacing: 0.1rem;
+  }
+  /*
+ ================
+ End Section Four 
+ ================
+ */
+}
+
+@media (min-width: 992px) {
+  /* 
+ ================== 
+ Navbar and Header
+ ==================
+ */
+  .header {
+    height: 17vh;
+  }
+
+  .navbar {
+    right: -30vw;
+    width: 30vw;
+  }
+  /* 
+ ================== 
+ End Navbar and Header
+ ==================
+ */
+
+  /* 
+ ================== 
+ Section One
+ ==================
+ */
+  .sec-one {
+    height: 250vh;
+  }
+  .sec-one .text-sec-one {
+    width: 65%;
+    gap: 0.7rem;
+    padding-top: 2rem;
+  }
+
+  .sec-one .text-sec-one .p-creative {
+    font-size: clamp(0.5em, 1em, 2.3em);
+    letter-spacing: 3px;
+  }
+
+  .sec-one .text-sec-one h2 {
+    font-size: clamp(0.5em, 1.7em, 5em);
+  }
+  .sec-one .text-sec-one .p-lorem {
+    width: 50vw;
+    font-size: clamp(0.5em, 1.1em, 2em);
+  }
+
+  .sec-one img {
+    position: relative;
+    bottom: 9.9em;
+    left: 5.71em;
+    width: clamp(30vw, 80vw, 110vw);
+  }
+
+  .icon-about {
+    display: none;
+  }
+  /* 
+ ================== 
+ End Section One
+ ==================
+ */
+
+  /* 
+ ================== 
+ Section Two
+ ==================
+ */
+  .sec-two .text-sec-two .p-loremm {
+    width: 68%;
+  }
+
+  .sec-two .text-sec-two .btn-view {
+    width: 10vw;
+  }
+
+  .sec-two .four-div {
+    width: 60vw;
+    gap: 1.7rem;
+    margin-top: 3rem;
+  }
+
+  .sec-two .four-div div {
+    min-width: 80%;
+  }
+
+  .sec-two .four-div div img {
+    width: clamp(10vw, 2vw, 50vw);
+    padding-top: 0.8rem;
+  }
+
+  .sec-two .four-div div:hover {
+    transform: translateY(-2rem);
+  }
+
+  .sec-two .four-div div h3 {
+    font-size: clamp(1vw, 2.4vw, 6vw);
+  }
+  .sec-two .four-div div p {
+    font-size: clamp(1vw, 1.5vw, 6vw);
+    padding-top: 0.6rem;
+  }
+  /* 
+ ================== 
+ End Section Two
+ ==================
+ */
+
+  /*
+ ================
+ Section Three 
+ ================
+ */
+  .sec-three {
+    gap: 1rem;
+    padding: 1.7rem;
+  }
+
+  .sec-three .clean-modern div h5 {
+    font-size: clamp(0.4em, 1.6rem, 10em);
+  }
+  .sec-three .clean-modern div p {
+    font-size: clamp(0.4em, 0.8rem, 10em);
+    line-height: 1.7rem;
+  }
+
+  .sec-three .clean-modern div img {
+    width: clamp(5vw, 10vw, 38vw);
+  }
+
+  .sec-three .text-sec-three-div h2 {
+    font-size: clamp(0.4em, 1.4rem, 10em);
+    margin: 0.3rem auto;
+  }
+
+  .sec-three .text-sec-three-div .p-lorem-sec-three {
+    width: 50%;
+    font-size: clamp(0.4em, 1.2rem, 10em);
+    line-height: 1.8rem;
+  }
+  /*
+ ================
+ End Section Three 
+ ================
+ */
+
+  /*
+ ================
+ Section Four 
+ ================
+ */
+  .sec-four {
+    gap: 5rem;
+  }
+
+  /*
+ ================
+ End Section Four 
+ ================
+ */
+}
+
+@media (min-width: 1200px) {
+  /* 
+ ================== 
+ Navbar and Header
+ ==================
+ */
+  .header {
+    height: 17vh;
+  }
+
+  .navbar {
+    right: -25vw;
+    width: 25vw;
+  }
+  /* 
+ ================== 
+ End Navbar and Header
+ ==================
+ */
+
+  /* 
+ ================== 
+ Section One
+ ==================
+ */
+  .sec-one {
+    height: 280vh;
+  }
+
+  .sec-one .text-sec-one h2 {
+    font-size: clamp(0.5em, 1.9em, 5em);
+  }
+  .sec-one .text-sec-one .p-lorem {
+    width: 40vw;
+    font-size: clamp(0.5em, 1.1em, 2em);
+  }
+
+  .sec-one img {
+    bottom: 17.2em;
+    left: 7em;
+  }
+
+  .icon-about {
+    display: none;
+  }
+  /* 
+ ================== 
+ End Section One
+ ==================
+ */
+
+  /* 
+ ================== 
+ Section Two
+ ==================
+ */
+  .sec-two .text-sec-two .p-loremm {
+    width: 50%;
+  }
+  /* 
+ ================== 
+ End Section Two
+ ==================
+ */
+
+  /*
+ ================
+ Section Three 
+ ================
+ */
+  .sec-three {
+    gap: 2rem;
+    padding: 1.7rem;
+  }
+
+  .sec-three .clean-modern div h5 {
+    font-size: clamp(0.4em, 1.9rem, 10em);
+  }
+  .sec-three .clean-modern div p {
+    font-size: clamp(0.4em, 1rem, 10em);
+  }
+
+  .sec-three .text-sec-three-div h2 {
+    font-size: clamp(0.4em, 1.7rem, 10em);
+  }
+
+  /*
+ ================
+ End Section Three 
+ ================
+ */
+
+  /*
+ ================
+ Section Four 
+ ================
+ */
+  .sec-four {
+    gap: 8rem;
+  }
+
+  /*
+ ================
+ End Section Four 
+ ================
+ */
+}
+
+@media (min-width: 1400px) {
+  /* 
+ ================== 
+ Navbar and Header
+ ==================
+ */
+  .header {
+    height: 19vh;
+  }
+  .logo {
+    margin: 3rem;
+  }
+  .logo h1 {
+    font-size: clamp(1em, 2.7em, 4em);
+  }
+
+  .logo p {
+    letter-spacing: 4px;
+  }
+
+  .navbar {
+    right: -60vw;
+    width: 60vw;
+    padding-top: 3.2rem;
+    background-color: #12121200;
+  }
+
+  .header .navbar ul {
+    flex-direction: row;
+    gap: 3rem;
+    bottom: 24.3rem;
+    left: -5rem;
+  }
+
+  .header .navbar ul li a {
+    font-size: clamp(0.5em, 1.2em, 5em);
+  }
+
+  .hambourg {
+    display: none;
+  }
+
+  /* 
+ ================== 
+ End Navbar and Header
+ ==================
+ */
+
+  /* 
+ ================== 
+ Section One
+ ==================
+ */
+  .sec-one {
+    height: 140vh;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .sec-one .text-sec-one {
+    width: 79%;
+    align-items: flex-start;
+    text-align: left;
+    gap: 0.7rem;
+    padding-top: 10rem;
+  }
+
+  .sec-one .text-sec-one .p-creative {
+    font-size: clamp(0.5em, 1em, 2em);
+    letter-spacing: 3px;
+    color: #6edbb7;
+  }
+
+  .sec-one .text-sec-one h2 {
+    width: 30vw;
+    font-size: clamp(0.5em, 63px, 10em);
+  }
+  .sec-one .text-sec-one .p-lorem {
+    width: 33vw;
+    font-size: clamp(0.5em, 1.2em, 2em);
+    line-height: 1.8rem;
+    text-align: left;
+  }
+
+  .sec-one img {
+    position: relative;
+    bottom: 2.77em;
+    left: 0;
+    width: clamp(30vw, 37vw, 110vw);
+  }
+
+  .icon-about {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 0.4rem;
+    margin-left: 3rem;
+    margin-top: 4rem;
+    color: white;
+  }
+
+  .icon-about i {
+    color: #6edbb7;
+    text-align: center;
+    font-size: clamp(0.5em, 2.8em, 4em);
+  }
+
+  .icon-about p {
+    font-size: clamp(0.5em, 1em, 4em);
+    padding: 0.4rem;
+  }
+
+  .icon-about .text-icon-about {
+    position: relative;
+    display: inline-block;
+  }
+
+  .icon-about .text-icon-about .line::after {
+    content: "";
+    position: absolute;
+    left: 0.3em;
+    bottom: 1.8em;
+    width: 80%;
+    height: 2px;
+    background-color: #6edbb7;
+  }
+  /* 
+ ================== 
+ End Section One
+ ==================
+ */
+
+  /* 
+ ================== 
+ Section Two
+ ==================
+ */
+  .sec-two {
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-direction: row;
+    text-align: left;
+    padding: 1rem;
+  }
+
+  .sec-two .text-sec-two {
+    position: relative;
+    top: 3em;
+    left: 2em;
+  }
+  .sec-two .text-sec-two h2 {
+    font-size: clamp(1em, 3em, 6em);
+  }
+
+  .sec-two .text-sec-two .p-loremm {
+    width: 80%;
+    margin: 0;
+    font-size: clamp(0.5em, 1.1em, 2em);
+    color: rgb(116, 112, 112);
+  }
+
+  .sec-two .text-sec-two .btn-view {
+    width: 8vw;
+    margin-top: 1rem;
+  }
+
+  .sec-two .four-div {
+    gap: 1rem;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 250vw;
+  }
+
+  .sec-two .four-div div {
+    height: 50vh;
+    margin: 0.5rem 1rem;
+    transition: transform 0.4s;
+    align-items: center;
+    text-align: center;
+    min-width: 43%;
+  }
+
+  .sec-two .four-div div img {
+    width: clamp(5vw, 6vw, 15vw);
+  }
+
+  .sec-two .four-div div h3 {
+    padding-top: 1rem;
+    font-size: clamp(0.6vw, 1.6vw, 6vw);
+  }
+  .sec-two .four-div div p {
+    font-size: clamp(0.3vw, 1vw, 3vw);
+    padding-top: 0.6rem;
+  }
+
+  /* 
+ ================== 
+ End Section Two
+ ==================
+ */
+
+  /*
+ ================
+ Section Three 
+ ================
+ */
+  .sec-three {
+    flex-direction: row;
+    gap: 1rem;
+    padding: 0;
+  }
+
+  .sec-three .img-div img {
+    width: clamp(20vw, 40vw, 80vw);
+  }
+  .sec-three .clean-modern div {
+    margin-top: 0;
+  }
+
+  .sec-three .All-clean-modern .text-sec-three-div {
+    text-align: left;
+  }
+  .sec-three .All-clean-modern .text-sec-three-div .about {
+    margin-left: 11.5rem;
+    font-size: clamp(0.4em, 1.2rem, 5em);
+    color: #6edbb7;
+  }
+  .sec-three .clean-modern {
+    display: flex;
+    flex-direction: row;
+  }
+  .sec-three .clean-modern .code-design h5 {
+    font-size: clamp(0.4em, 1.7rem, 10em);
+  }
+  .sec-three .clean-modern .code-design p {
+    font-size: clamp(0.4em, 1.2rem, 10em);
+    width: 70%;
+  }
+
+  .sec-three .clean-modern div img {
+    width: clamp(5vw, 7vw, 38vw);
+  }
+
+  .sec-three .text-sec-three-div h2 {
+    font-size: clamp(0.4em, 3rem, 10em);
+    width: 55%;
+  }
+
+  .sec-three .text-sec-three-div .p-lorem-sec-three {
+    width: 50%;
+    padding-top: 0.5rem;
+    margin-right: 13.5rem;
+  }
+
+  .All-clean-modern .text-sec-three-div {
+    margin-bottom: 12rem;
+  }
+
+  /*
+ ================
+ End Section Three 
+ ================
+ */
+
+  /*
+ ================
+ Section Four 
+ ================
+ */
+  .sec-four {
+    height: 59vh;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .sec-four div img {
+    width: clamp(3vw, 6vw, 38vw);
+  }
+
+  .sec-four div .num-div span {
+    font-size: clamp(0.4em, 2.9rem, 10em);
+  }
+
+  .sec-four div .num-div {
+    font-size: clamp(0.4em, 1.5rem, 10em);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-weight: 600;
+  }
+  .sec-four div p {
+    font-size: clamp(0.4em, 1.5rem, 10em);
+  }
+  /*
+ ================
+ End Section Four 
+ ================
+ */
+}
+
+@media (min-width: 1600px) {
+  .header {
+    height: 12vh;
+  }
+
+  .header .navbar ul {
+    flex-direction: row;
+    gap: 2.5rem;
+    bottom: 44.8rem;
+    left: -5rem;
+  }
+
+  .navbar {
+    right: -5vw;
+    width: 50vw;
+    padding-top: 3.2rem;
+    background-color: #12121200;
+  }
+
+  .header .navbar ul {
+    flex-direction: row;
+    gap: 3rem;
+    bottom: 44.9rem;
+    left: -10rem;
+  }
+
+  .sec-one {
+    height: 92.4vh;
+  }
+
+  .sec-one .text-sec-one .p-lorem {
+    width: 30vw;
+  }
+
+  .sec-two .four-div div {
+    height: 30vh;
+  }
+
+  .sec-three .All-clean-modern .text-sec-three-div .about {
+    margin-left: 14.2rem;
+    font-size: clamp(0.4em, 1.2rem, 5em);
+    color: #6edbb7;
+  }
+
+  .sec-three .text-sec-three-div h2 {
+    font-size: clamp(0.4em, 3rem, 10em);
+    width: 50%;
+  }
+
+  .sec-three .text-sec-three-div .p-lorem-sec-three {
+    width: 50%;
+    margin-right: 14rem;
+  }
+
+  .sec-four {
+    height: 40vh;
+  }
+}
